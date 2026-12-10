@@ -15,7 +15,10 @@ Abra o site, escolha uma fase (cena ou música), assista e baixe o vídeo. Não 
 7. Cena 4 – Vídeo Sala
 8. Música 4 – Vencendo Vem Jesus!
 
-## Como adicionar um vídeo
+## Vídeo da Música 1
 
-1. Envie o arquivo `.mp4` para a pasta `videos/` (nome sem espaços nem acentos, por exemplo `meu-video.mp4`).
-2. No `index.html`, acrescente uma linha na lista `V`, com a fase (de 0 a 7), o nome que aparece na tela, o nome do arquivo e o tamanho em bytes.
+A Música 1 ainda não tem vídeo. Quando estiver pronto, envie o arquivo com o nome **`musica-1.mp4`** para a pasta `videos/` ([enviar arquivo](https://github.com/adriennobre-star/cantata-level-up/upload/main/videos)). O site mostra o vídeo sozinho, sem mudar nada no código. Pelo site do GitHub o limite é 25 MB por arquivo.
+
+## Trocar um vídeo
+
+Envie o novo arquivo para `videos/` com o mesmo nome do antigo. Os nomes estão na lista `S` do `index.html`.
